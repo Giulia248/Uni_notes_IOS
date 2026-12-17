@@ -5,40 +5,33 @@
             "courses": [
                 {
                     "id": "matematica_programmazione",
-                    "name": "Matematica e Fondamenti di programmazioned",
+                    "name": "Matematica e Fondamenti di programmazione",
                     "detail": "Cluster Matematica e Fondamenti di programmazione completo",
-                    "overview": "Il cluster è finalizzato a fornire allo studente le conoscenze matematiche,
-                metodologiche e operative di base necessarie per l'analisi e la risoluzione di problemi mediante
-                modellazione matematica e successiva implementazione algoritmica.
-                Il percorso formativo introduce il linguaggio formale e i concetti fondamentali della matematica, utili
-                per la descrizione di dati, relazioni e problemi, affiancandoli ai fondamenti della programmazione e
-                degli algoritmi. In particolare, vengono fornite le prime competenze di sviluppo software, con
-                riferimento ai meccanismi essenziali della computazione e al ragionamento algoritmico finalizzato alla
-                risoluzione di problemi formalizzati in termini matematici.",
-                "lessons": [
-                    {
-                        "id": "Equazioni_lineari_non_omogenee_seno_coseno",
-                        "number": "1.1.1",
-                        "title": "Equazioni lineari non omogenee seno coseno",
-                        "summary": "Extra 1",
-                        "pdf": "Equazioni_lineari_non_omogenee_seno_coseno"
-                    },
-                    {
-                        "id": "Formulario_completo_di_matematica",
-                        "number": "1.1.2",
-                        "title": "Formulario completo di matematica",
-                        "summary": "Extra 2",
-                        "pdf": "Formulario_completo_di_matematica"
-                    },
-                    {
-                        "id": "Matematica_capire_collegare_risolvere",
-                        "number": "1.1.3",
-                        "title": "Matematica capire collegare risolvere",
-                        "summary": "Extra 3",
-                        "pdf": "Matematica capire collegare risolvere"
-                    },
-                ]
-                }
+                    "overview": "Il cluster è finalizzato a fornire allo studente le conoscenze matematiche, metodologiche e operative di base necessarie per l'analisi e la risoluzione di problemi mediante modellazione matematica e successiva implementazione algoritmica. Il percorso formativo introduce il linguaggio formale e i concetti fondamentali della matematica, utili per la descrizione di dati, relazioni e problemi, affiancandoli ai fondamenti della programmazione e degli algoritmi. In particolare, vengono fornite le prime competenze di sviluppo software, con riferimento ai meccanismi essenziali della computazione e al ragionamento algoritmico finalizzato alla risoluzione di problemi formalizzati in termini matematici.",
+                    "lessons": [
+                        {
+                            "id": "Equazioni_lineari_non_omogenee_seno_coseno",
+                            "number": "1.1.1",
+                            "title": "Equazioni lineari non omogenee seno coseno",
+                            "summary": "Extra 1",
+                            "pdf": "Equazioni_lineari_non_omogenee_seno_coseno"
+                        },
+                        {
+                            "id": "Formulario_completo_di_matematica",
+                            "number": "1.1.2",
+                            "title": "Formulario completo di matematica",
+                            "summary": "Extra 2",
+                            "pdf": "Formulario_completo_di_matematica"
+                        },
+                        {
+                            "id": "Matematica_capire_collegare_risolvere",
+                            "number": "1.1.3",
+                            "title": "Matematica capire collegare risolvere",
+                            "summary": "Extra 3",
+                            "pdf": "Matematica_capire_collegare_risolvere"
+                        }
+                    ]
+                },
                 {
                     "id": "reti_cloud",
                     "name": "Reti e Cloud",
@@ -51,14 +44,14 @@
                             "title": "Segnali digitali, codifica e spettro",
                             "summary": "Lezione 1.1",
                             "pdf": "1.1.1 Segnali digitali, codifica e spettro"
-                        }
+                        },
                         {
                             "id": "reti_cloud_1_1_2",
                             "number": "1.1.2",
                             "title": "Multiplexing e commutazione",
                             "summary": "Lezione 1.2",
                             "pdf": "1.2 Multiplexing e commutazione"
-                        }
+                        },
                         {
                             "id": "reti_cloud_1_1_3",
                             "number": "1.1.3",
