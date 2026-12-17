@@ -24,7 +24,7 @@ struct LessonsIndexView: View {
 
                     HorizontalRule()
                 } else {
-                    ForEach(course.lessons.enumerated(), id: \.element.id) { index, lesson in
+                    ForEach(Array(course.lessons.enumerated()), id: \.element.id) { index, lesson in
                         NavigationLink(value: LessonRoute(course: course, index: index)) {
                             LessonRowView(lesson: lesson)
                         }
