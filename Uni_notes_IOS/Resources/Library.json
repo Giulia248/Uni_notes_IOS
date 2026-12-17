@@ -1,0 +1,32 @@
+{
+  "years": [
+    {
+      "year": 1,
+      "courses": [
+        {
+          "id": "reti_cloud",
+          "name": "Reti e Cloud",
+          "detail": "Cluster Architetture informatiche e Reti",
+          "overview": "Il cluster è finalizzato a fornire allo studente le conoscenze di base relative all'organizzazione dei sistemi di calcolo e alle infrastrutture di rete, necessarie per comprendere il funzionamento dei sistemi informatici moderni e i meccanismi che ne regolano l'esecuzione dei programmi, la gestione delle risorse e la comunicazione tra sistemi.",
+          "lessons": [
+            {
+              "id": "reti_cloud_1_1_1",
+              "number": "1.1.1",
+              "title": "Segnali digitali, codifica e spettro",
+              "summary": "Lezione 1.1",
+              "pdf": "1.1.1 Segnali digitali, codifica e spettro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2,
+      "courses": []
+    },
+    {
+      "year": 3,
+      "courses": []
+    }
+  ]
+}
