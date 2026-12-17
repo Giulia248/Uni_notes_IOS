@@ -52,24 +52,6 @@ Open `Uni_notes_IOS/Resources/Library.json` and add a class inside the year you 
 
 `pdf` is the file name **without** `.pdf`, written exactly as the file is named. If it does not match, the lesson screen says the notes were not found instead of showing a blank page.
 
-### Run the app
-
-Open `Uni_notes_IOS.xcodeproj` in Xcode, pick an iPhone simulator and press Run (`Cmd+R`).
-
-From the terminal:
-
-```bash
-xcodebuild -project Uni_notes_IOS.xcodeproj -scheme Uni_notes_IOS -destination 'platform=iOS Simulator,name=iPhone 17' build
-```
-
-### Version
-
-The version shown at the bottom of the home screen comes from `MARKETING_VERSION` in the target's build settings, the way `js/version.js` works on the website. Change it there and it updates everywhere.
-
-### Notes on the design
-
-The look follows the website: squared paper background, serif titles, and one highlight colour per year (green, blue, purple). The app also has a dark version of each colour, so it is readable at night.
-
 ## Italiano
 
 La versione iOS del [sito Uni notes](https://giulia248.github.io/Uni_notes/). Fa le stesse cose: la schermata principale elenca i corsi per anno, la schermata di un corso mostra la descrizione e l'indice delle lezioni, e la schermata di una lezione mostra il PDF degli appunti.
@@ -120,20 +102,3 @@ Apri `Uni_notes_IOS/Resources/Library.json` e aggiungi un corso dentro l'anno ch
 
 `pdf` è il nome del file **senza** `.pdf`, scritto esattamente come si chiama il file. Se non coincide, la schermata della lezione dice che gli appunti non sono stati trovati invece di mostrare una pagina vuota.
 
-### Eseguire l'app
-
-Apri `Uni_notes_IOS.xcodeproj` in Xcode, scegli un simulatore iPhone e premi Run (`Cmd+R`).
-
-Dal terminale:
-
-```bash
-xcodebuild -project Uni_notes_IOS.xcodeproj -scheme Uni_notes_IOS -destination 'platform=iOS Simulator,name=iPhone 17' build
-```
-
-### Versione
-
-La versione mostrata in fondo alla schermata principale viene da `MARKETING_VERSION` nelle impostazioni del target, come fa `js/version.js` sul sito. Cambiala lì e si aggiorna ovunque.
-
-### Note sulla grafica
-
-L'aspetto segue il sito: sfondo a quadretti, titoli con il font serif e un colore di evidenziazione per ogni anno (verde, blu, viola). L'app ha anche una versione scura di ogni colore, così si legge bene di notte.
